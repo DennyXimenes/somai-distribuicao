@@ -73,6 +73,9 @@ A proposta é concentrar recursos úteis em uma interface clara, com funções i
 
 ## Capturas reais do aplicativo
 
+<!-- SOMAI_REAL_SCREENSHOTS_START -->
+<!-- SOMAI_REAL_SCREENSHOTS_END -->
+
 [Veja as telas no site do Somaí](https://somaioficial.netlify.app/).
 
 ## Como instalar
