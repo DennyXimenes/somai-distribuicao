@@ -86,13 +86,7 @@ A proposta é concentrar recursos úteis em uma interface clara, com funções i
 
 ## Atualizações do Somaí
 
-Este repositório também contém a infraestrutura pública de distribuição:
-
-- `update.json` — manifesto consultado pelo aplicativo para verificar novas versões;
-- `.github/workflows/somai-atualizacoes.yml` — automação de publicação do manifesto;
-- [Releases](https://github.com/DennyXimenes/somai-atualizacoes/releases) — arquivos APK publicados.
-
-O código-fonte completo e as **chaves de assinatura** são mantidos separadamente, em armazenamento privado. Nenhuma chave, senha ou arquivo de assinatura deve ser enviado a este repositório.
+O aplicativo consulta o [arquivo de atualização](update.json) para verificar novas versões. Os instaladores oficiais estão em [Releases](https://github.com/DennyXimenes/somai-atualizacoes/releases).
 
 ## Privacidade e uso responsável
 
